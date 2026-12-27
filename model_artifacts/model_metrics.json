@@ -1,0 +1,147 @@
+{
+  "version": "1.1.0",
+  "trained_at": "2026-12-26T10:30:02.721666+00:00",
+  "total_rows": 58644,
+  "train_rows": 40986,
+  "val_rows": 8829,
+  "test_rows": 8829,
+  "train_cutoff_date": "2026-05-19",
+  "val_cutoff_date": "2026-09-05",
+  "best_params": {
+    "ridge_alpha": 50.0,
+    "lightgbm": {
+      "n_estimators": 700,
+      "learning_rate": 0.03,
+      "num_leaves": 63,
+      "colsample_bytree": 0.8,
+      "subsample": 0.8
+    }
+  },
+  "feature_count": 35,
+  "features": [
+    "city_id",
+    "lat",
+    "lon",
+    "elevation",
+    "month_sin",
+    "month_cos",
+    "dow_sin",
+    "dow_cos",
+    "is_weekend",
+    "wind_dir_sin",
+    "wind_dir_cos",
+    "temperature_2m_mean",
+    "relative_humidity_2m_mean",
+    "pressure_msl_mean",
+    "wind_speed_10m_mean",
+    "precipitation_sum",
+    "pm2_5",
+    "pm10",
+    "nitrogen_dioxide",
+    "pm_ratio",
+    "pm2_5_lag1",
+    "pm10_lag1",
+    "nitrogen_dioxide_lag1",
+    "temperature_2m_mean_lag1",
+    "wind_speed_10m_mean_lag1",
+    "pressure_msl_mean_lag1",
+    "pm2_5_diff1",
+    "pm2_5_roll3",
+    "pm2_5_roll7",
+    "pm10_diff1",
+    "pm10_roll3",
+    "pm10_roll7",
+    "nitrogen_dioxide_diff1",
+    "nitrogen_dioxide_roll3",
+    "nitrogen_dioxide_roll7"
+  ],
+  "validation_models": {
+    "ridge_baseline": {
+      "pm2_5": {
+        "mae": 1.597,
+        "rmse": 2.258,
+        "r2": 0.676
+      },
+      "pm10": {
+        "mae": 2.632,
+        "rmse": 3.555,
+        "r2": 0.6387
+      },
+      "no2": {
+        "mae": 0.893,
+        "rmse": 1.589,
+        "r2": 0.8813
+      }
+    },
+    "lightgbm": {
+      "pm2_5": {
+        "mae": 1.471,
+        "rmse": 2.126,
+        "r2": 0.713
+      },
+      "pm10": {
+        "mae": 2.344,
+        "rmse": 3.328,
+        "r2": 0.6835
+      },
+      "no2": {
+        "mae": 0.734,
+        "rmse": 1.437,
+        "r2": 0.9029
+      }
+    }
+  },
+  "models": {
+    "persistence_baseline": {
+      "pm2_5": {
+        "mae": 3.094,
+        "rmse": 4.909,
+        "r2": 0.576
+      },
+      "pm10": {
+        "mae": 4.387,
+        "rmse": 6.73,
+        "r2": 0.5544
+      },
+      "no2": {
+        "mae": 1.793,
+        "rmse": 3.409,
+        "r2": 0.7738
+      }
+    },
+    "ridge_baseline": {
+      "pm2_5": {
+        "mae": 2.892,
+        "rmse": 4.364,
+        "r2": 0.6649
+      },
+      "pm10": {
+        "mae": 4.116,
+        "rmse": 5.994,
+        "r2": 0.6466
+      },
+      "no2": {
+        "mae": 1.696,
+        "rmse": 3.009,
+        "r2": 0.8238
+      }
+    },
+    "lightgbm": {
+      "pm2_5": {
+        "mae": 2.809,
+        "rmse": 4.357,
+        "r2": 0.666
+      },
+      "pm10": {
+        "mae": 3.967,
+        "rmse": 5.911,
+        "r2": 0.6562
+      },
+      "no2": {
+        "mae": 1.562,
+        "rmse": 2.845,
+        "r2": 0.8425
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+﻿pandas
+numpy
+requests
+scikit-learn
+lightgbm
+joblib
+fastapi
+uvicorn[standard]
+pydantic-settings
+sqlalchemy
+cachetools
+slowapi
+pyjwt
+bcrypt
+jinja2
+httpx

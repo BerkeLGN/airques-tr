@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AirQues 🇹🇷 — Hava Kalitesi Tahmini</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div id="map" aria-label="Türkiye Hava Kalitesi Haritası"></div>
+
+  <header class="brand-badge">
+    <span class="brand-dot"></span>
+    <span class="brand-title" style="display:inline-flex; align-items:center; gap:6px;">
+      AirQues
+      <svg width="20" height="14" viewBox="0 0 1200 800" style="border-radius:2px; box-shadow:0 0 0 1px rgba(15,23,42,0.12);" aria-label="Türkiye Bayrağı">
+        <rect width="1200" height="800" fill="#E30A17"/>
+        <circle cx="425" cy="400" r="200" fill="#fff"/>
+        <circle cx="475" cy="400" r="160" fill="#E30A17"/>
+        <polygon fill="#fff" points="583.334,400 764.235,458.779 652.431,304.894 652.431,495.106 764.235,341.221"/>
+      </svg>
+    </span>
+    <span class="brand-sub">Ertesi Gün Hava Kalitesi Tahmini</span>
+  </header> 
+
+  <div class="search-wrapper">
+    <div class="search-box">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.3-4.3"></path>
+      </svg>
+      <input
+        id="city-search"
+        class="search-input"
+        type="text"
+        placeholder="İl ara"
+        autocomplete="off"
+      />
+    </div>
+    <div id="search-results" class="search-results" role="listbox"></div>
+  </div>
+
+  <div class="aqi-legend" aria-label="Hava Kalitesi Renk Ölçeği">
+    <div class="legend-item"><span class="legend-dot" style="background:#10B981"></span>İyi</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#84CC16"></span>Orta</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#FACC15"></span>Makul</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#F97316"></span>Kötü</div>
+    <div class="legend-item"><span class="legend-dot" style="background:#EF4444"></span>Çok Kötü</div>
+  </div>
+
+  <aside id="detail-card" class="detail-card" aria-live="polite"></aside>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
